@@ -37,7 +37,7 @@ Você precisa já ter entrado na sua conta pelo Claude Code, pelo Codex ou pelo 
 
 ## ✨ O que ele faz
 
-- Mostra a cota de cada serviço e uma previsão feita com o seu uso recente.
+- Mostra a cota de cada serviço, uma previsão feita com o seu uso recente e a pausa sugerida quando ela pode acabar antes.
 - Guarda o histórico no seu computador e desenha o gráfico, com a previsão tracejada.
 - Avisa quando há promoção de uso em dobro.
 - Mostra os resets guardados do Codex e quando vencem.
