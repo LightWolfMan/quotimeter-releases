@@ -40,7 +40,7 @@ Você precisa já ter entrado na sua conta pelo Claude Code, pelo Codex ou pelo 
 - Mostra a cota de cada serviço, uma previsão feita com o seu uso recente e a pausa sugerida quando ela pode acabar antes.
 - Guarda o histórico no seu computador e desenha o gráfico, com a previsão tracejada.
 - Avisa quando há promoção de uso em dobro.
-- Mostra os resets guardados do Codex e quando vencem.
+- Mostra os resets guardados do Codex, quando vencem, o melhor horário para usar e se ainda precisa pausar depois dele.
 - 🧪 **Experimental:** usa um reset guardado do Codex direto pelo painel, sempre depois de um clique seu. Ainda não foi testado com um reset de verdade. Se falhar, use o reset pelo próprio Codex.
 
 ## 🔒 Privacidade
