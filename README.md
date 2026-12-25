@@ -4,7 +4,7 @@
 
 **Quanto da sua cota de IA já foi, e se ela dura até renovar.<br>Claude, Codex e Grok Bot num painel só, ao lado do relógio do Windows.**
 
-[![Baixar a versão mais recente](https://img.shields.io/github/v/release/LightWolfMan/quotimeter-releases?label=baixar&style=for-the-badge&color=0078d4)](https://github.com/LightWolfMan/quotimeter-releases/releases/latest)
+[![Baixar a versão mais recente](https://img.shields.io/github/v/release/LightWolfMan/quotimeter-releases?label=baixar&style=for-the-badge&color=0078d4)](https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Setup.exe)
 &nbsp;
 ![Windows 10 e 11](https://img.shields.io/badge/Windows-10%201809%2B%20%7C%2011-2f9e6a?style=for-the-badge)
 
@@ -18,7 +18,7 @@
 
 ## ⬇️ Baixar e instalar
 
-1. Baixe o **`Quotimeter-Setup-x.y.z.exe`** na [página da última versão](https://github.com/LightWolfMan/quotimeter-releases/releases/latest).
+1. **[Baixe o instalador](https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Setup.exe)**. Este link sempre traz a última versão; as novidades estão na [página dela](https://github.com/LightWolfMan/quotimeter-releases/releases/latest).
 2. Abra o instalador. Não precisa ser administrador.
 3. Clique no ícone ao lado do relógio para abrir o painel.
 
