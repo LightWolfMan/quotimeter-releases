@@ -26,7 +26,7 @@ São endereços não oficiais, que podem mudar sem aviso. Um serviço desligado 
 
 - **Login do Codex:** quando vence, é renovado e gravado de volta no `auth.json`, como o próprio Codex faz.
 - **Login do Claude:** quando vence, o programa executa `claude update`, que renova o login. Isso pode instalar uma versão mais nova do Claude Code.
-- **Reset do Codex (experimental):** só é gasto depois de um clique seu no painel.
+- **Reset do Codex:** só é gasto depois de um clique seu no painel.
 
 ## O que ele guarda no seu computador
 
