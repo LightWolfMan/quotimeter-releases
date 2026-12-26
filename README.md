@@ -1,78 +1,107 @@
 <div align="center">
 
-# 🏎️ Quotimeter
+# Quotimeter
 
-**Quanto da sua cota de IA já foi, e se ela dura até renovar.<br>Claude, Codex, Grok Bot e Muse num painel só, ao lado do relógio, no Windows e no Arch Linux.**
+**See how much of your AI quota is gone, and whether it will last until the reset.**<br>
+Claude, Codex, Grok Bot and Muse in a single tray panel.
 
-[![Baixar a versão mais recente](https://img.shields.io/github/v/release/LightWolfMan/quotimeter-releases?label=baixar&style=for-the-badge&color=0078d4)](https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Setup.exe)
-&nbsp;
-![Windows 10 e 11](https://img.shields.io/badge/Windows-10%201809%2B%20%7C%2011-2f9e6a?style=for-the-badge)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-XFCE%20%2B%20X11-1793d1?style=for-the-badge)
+**English** · [Português (Brasil)](README.pt-BR.md)
 
-<img src="imagens/painel-escuro.png" width="320" alt="Painel no tema escuro, com dados de exemplo"> &nbsp; <img src="imagens/grafico.png" width="320" alt="Gráfico do histórico com previsão tracejada, com dados de exemplo">
+[![Latest release](https://img.shields.io/github/v/release/LightWolfMan/quotimeter-releases?style=flat-square&label=release&color=0078d4)](https://github.com/LightWolfMan/quotimeter-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/LightWolfMan/quotimeter-releases/total?style=flat-square&color=2f9e6a)](https://github.com/LightWolfMan/quotimeter-releases/releases)
+![Windows 10 1809+ and 11](https://img.shields.io/badge/Windows-10%201809%2B%20%7C%2011-0078d4?style=flat-square)
+![Arch Linux with XFCE on X11](https://img.shields.io/badge/Arch%20Linux-XFCE%20%2B%20X11-1793d1?style=flat-square)
 
-*Imagens com dados de exemplo.*
+<img src="imagens/painel-escuro.png" width="320" alt="Quotimeter panel in the dark theme"> &nbsp; <img src="imagens/grafico.png" width="320" alt="Usage history chart with a dashed forecast">
+
+<sub>Screenshots use sample data. The interface is mostly in Brazilian Portuguese for now.</sub>
 
 </div>
 
-> **English:** Quotimeter is a tray app for Windows and Arch Linux that shows how much of your Claude, Codex, Grok Bot and (experimental) Muse usage limits is gone and whether it will last until the next reset. The interface is mostly in Brazilian Portuguese for now.
+## Contents
 
-## ⬇️ Windows
+- [Features](#features)
+- [Installation](#installation)
+- [Getting started](#getting-started)
+- [Icon colors](#icon-colors)
+- [Privacy](#privacy)
+- [Support](#support)
+- [Credits and licenses](#credits-and-licenses)
 
-1. **[Baixe o instalador](https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Setup.exe)**. Este link sempre traz a última versão; as novidades estão na [página dela](https://github.com/LightWolfMan/quotimeter-releases/releases/latest).
-2. Abra o instalador. Não precisa ser administrador.
-3. Clique no ícone ao lado do relógio para abrir o painel.
+## Features
+
+- **Quotas and forecast:** shows usage for each service, a forecast based on your recent pace, and a suggested pause when the quota may run out early.
+- **History chart:** 5-hour, 24-hour, 7-day and 30-day views aligned with your quota session. The 24-hour view scrolls through the whole week.
+- **Codex resets:** shows saved resets, when they expire and the best time to use them. You can use one from the panel, always after your own click.
+- **Promotions:** lets you know when a double-usage promotion is on.
+- **Themes:** light, dark or following the system.
+- **Muse (experimental):** weekly quota for Meta's assistant. It stays off until you sign in. Meta offers no official way to read it, so it may stop working if the site changes.
+
+## Installation
+
+### Windows
+
+1. Download **[Quotimeter-Setup.exe](https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Setup.exe)**. This link always points to the latest version.
+2. Run it. Administrator rights are not required.
+3. Click the icon next to the clock to open the panel.
+
+To update, run the new installer over the current version. Your settings are kept.
 
 > [!NOTE]
-> **O Windows pode mostrar uma tela azul dizendo "O Windows protegeu o computador".** Isso acontece porque o instalador não tem assinatura digital paga. Para continuar: **Mais informações → Executar assim mesmo**. O SHA256 de cada versão está na página dela, se quiser conferir o arquivo.
+> Windows may show a blue "Windows protected your PC" screen because the installer is not digitally signed. Choose **More info → Run anyway**. Each [release page](https://github.com/LightWolfMan/quotimeter-releases/releases/latest) lists the SHA256 so you can check the file.
 
-## 🐧 Arch Linux
+### Arch Linux
 
-Com o `paru`, um comando instala tudo:
+With `paru`:
 
 ```sh
 curl -L https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Arch.tar.gz | tar xz && paru -Bi quotimeter
 ```
 
-Prefere um assistente? Ele instala, atualiza, repara e desinstala. Sem `paru` nem `yay`, usa o `makepkg`:
+Or with the assistant, which installs, updates, repairs and uninstalls. It falls back to `makepkg` when `paru` and `yay` are missing:
 
 ```sh
 curl -L https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Arch.tar.gz | tar xz && ./quotimeter/instalar.sh
 ```
 
-Depois, abra o **Quotimeter** pelo menu de aplicativos. Para atualizar, rode o mesmo comando de novo. Feito para o **XFCE no X11**; outros ambientes com bandeja podem funcionar, mas não foram testados. O login do Muse precisa do `chromium` e do `gnome-keyring`.
+Then open **Quotimeter** from the applications menu. Run the same command again to update.
 
-## 🔑 Antes de usar
+> [!IMPORTANT]
+> This is the first Linux release. It was tested on XFCE with X11 in a virtual display, not yet with real Claude, Codex and Grok Bot accounts. Other desktops with a system tray may work but are untested.
 
-Você precisa já ter entrado na sua conta pelo Claude Code, pelo Codex ou pelo Grok Bot neste computador. O Quotimeter usa esse login; ele não pede senha. O Muse é a exceção: você entra pela engrenagem, numa janela do próprio muse.ai.
+## Getting started
 
-## 🎨 As cores
+Quotimeter uses the sign-in that Claude Code, Codex or Grok Bot already keeps on your computer, so sign in to those apps first. It never asks for a password.
 
-| Ícone | Significa |
+Muse is the exception: open the gear, choose **Muse → Entrar** (Sign in) and sign in through a muse.ai window. On Linux this needs `chromium` and `gnome-keyring`.
+
+## Icon colors
+
+| Color | Meaning |
 |---|---|
-| 🟢 Verde | está dentro do ritmo ou dura até renovar |
-| 🟡 Dourado a 🟠 laranja | pode acabar antes; quanto mais laranja, mais perto do vermelho |
-| 🔴 Vermelho | neste ritmo, acaba antes de renovar |
+| 🟢 Green | On pace, or will last until the reset |
+| 🟡 Gold to 🟠 orange | May run out early; the more orange, the closer to red |
+| 🔴 Red | At this pace, it runs out before the reset |
 
-## ✨ O que ele faz
+## Privacy
 
-- Mostra a cota de cada serviço, uma previsão feita com o seu uso recente e a pausa sugerida quando ela pode acabar antes.
-- Guarda o histórico no seu computador e desenha o gráfico, com a previsão tracejada.
-- Avisa quando há promoção de uso em dobro.
-- Mostra os resets guardados do Codex, quando vencem e o melhor horário para usar.
-- Usa um reset guardado do Codex direto pelo painel, sempre depois de um clique seu.
-- 🧪 **Experimental:** mostra a cota semanal do Muse, o assistente da Meta. Fica desligado até você entrar pela engrenagem. A Meta não oferece leitura oficial, então pode parar de funcionar se o site mudar.
+Quotimeter has no server of its own and collects no data. It talks directly to each service, using the sign-in stored on your computer. Services you turn off are not queried. See [PRIVACY.en.md](PRIVACY.en.md) for the details.
 
-## 🔒 Privacidade
+> [!WARNING]
+> Quotas are read from **unofficial** endpoints, which may change or stop working without notice.
 
-O programa não tem servidor próprio nem coleta dados. Ele lê o login que os aplicativos já guardaram no seu computador e consulta direto os serviços de cada um. No Muse, guarda só a sessão do login que você fizer, criptografada para o seu usuário do Windows ou guardada no chaveiro do sistema, no Linux. Quando o login vence, ele pode renová-lo, como os próprios aplicativos fazem. Um serviço desligado na engrenagem não é consultado. Detalhes em [PRIVACY.md](PRIVACY.md).
+## Support
 
-As consultas usam endereços **não oficiais**, que podem mudar ou parar de funcionar sem aviso.
+Found a problem or have a suggestion? [Open an issue](https://github.com/LightWolfMan/quotimeter-releases/issues). Never paste tokens or sign-in files.
 
-## 📄 Créditos e licenças
+This repository hosts the installers only; Quotimeter's source code is private.
 
-Baseado no [Usage Monitor for Claude](https://github.com/jens-duttke/usage-monitor-for-claude), de Jens Duttke (MIT). A leitura do Grok Bot veio do [AI Status](https://github.com/gelzinn/ai-status) (MIT). A do Muse se baseia no [CodexBar](https://github.com/steipete/CodexBar) (MIT) e no [BrimDeck](https://github.com/MoFeng2223/BrimDeck) (Apache-2.0). As licenças de tudo que vai no instalador estão em [licencas](licencas).
+## Credits and licenses
 
-Projeto independente, **sem ligação com Anthropic, OpenAI, xAI ou Meta**. Os nomes pertencem aos seus donos.
+- Based on [Usage Monitor for Claude](https://github.com/jens-duttke/usage-monitor-for-claude) by Jens Duttke (MIT).
+- Grok Bot reading from [AI Status](https://github.com/gelzinn/ai-status) (MIT).
+- Muse reading based on [CodexBar](https://github.com/steipete/CodexBar) (MIT) and [BrimDeck](https://github.com/MoFeng2223/BrimDeck) (Apache-2.0).
 
-Este repositório traz só os instaladores; o código-fonte do Quotimeter é privado. Problemas e sugestões: [abra uma issue](https://github.com/LightWolfMan/quotimeter-releases/issues).
+Licenses for everything shipped in the installers are in [licencas](licencas).
+
+This is an independent project, **not affiliated with Anthropic, OpenAI, xAI or Meta**. All names belong to their owners.

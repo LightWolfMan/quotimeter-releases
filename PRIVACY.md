@@ -1,5 +1,7 @@
 # Privacidade
 
+[English](PRIVACY.en.md) · **Português (Brasil)**
+
 O Quotimeter roda só no seu computador. Não tem servidor próprio, anúncios, telemetria nem coleta de dados.
 
 ## O que ele lê
