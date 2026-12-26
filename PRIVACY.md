@@ -8,7 +8,9 @@ O Quotimeter roda só no seu computador. Não tem servidor próprio, anúncios, 
 - **Codex:** o login do Codex (`~/.codex/auth.json`) e, quando você abre o histórico do Codex, os arquivos de sessão, só para somar os tokens.
 - **Grok Bot:** o login guardado pelo aplicativo Grok Bot, que é descriptografado na memória com a proteção do seu próprio usuário do Windows.
 
-Logins e tokens nunca são gravados em outro lugar nem escritos em registros. Cada um só é enviado ao serviço a que pertence.
+- **Muse (experimental, desligado até você entrar):** você faz login numa janela do próprio muse.ai, aberta no Edge ou no Chrome com um perfil separado, apagado em seguida. O programa não vê a senha nem lê o login do aplicativo Muse. Ele guarda só a sessão desse login, criptografada para o seu usuário do Windows. Essa sessão dá acesso à sua conta do Muse; o programa a usa apenas para consultar a cota. "Sair", na engrenagem, apaga a sessão deste computador.
+
+Fora essa sessão do Muse, logins e tokens nunca são gravados em outro lugar. Nenhum é escrito em registros, e cada um só é enviado ao serviço a que pertence.
 
 ## Com quem ele se comunica
 
@@ -18,6 +20,7 @@ Logins e tokens nunca são gravados em outro lugar nem escritos em registros. Ca
 | `chatgpt.com` | cota e resets do Codex |
 | `auth.openai.com` | renovar o login vencido do Codex |
 | `api2.cursor.sh` | cota do Grok Bot |
+| `muse.ai` | cota do Muse, só depois que você entra |
 | `support.claude.com` e `learn.chatgpt.com` | páginas públicas de promoções e novidades, sem nenhum dado da conta |
 
 São endereços não oficiais, que podem mudar sem aviso. Um serviço desligado na engrenagem deixa de ter a cota consultada.
@@ -30,7 +33,7 @@ São endereços não oficiais, que podem mudar sem aviso. Um serviço desligado 
 
 ## O que ele guarda no seu computador
 
-- Preferências, histórico de percentuais e totais de tokens (só números), em `%LOCALAPPDATA%\UsageMonitorForAI`, `%LOCALAPPDATA%\CodexUsage` e `%LOCALAPPDATA%\UsageMonitorForClaude`. Essas pastas ficam depois de desinstalar; pode apagá-las se quiser.
+- Preferências, histórico de percentuais e totais de tokens (só números), em `%LOCALAPPDATA%\UsageMonitorForAI`, `%LOCALAPPDATA%\CodexUsage` e `%LOCALAPPDATA%\UsageMonitorForClaude`. Essas pastas ficam depois de desinstalar; pode apagá-las se quiser. A sessão do Muse é a exceção: a desinstalação a apaga.
 - Uma tarefa agendada para abrir com o Windows, se você deixar essa opção marcada, e o nome e o ícone usados nos avisos, no registro do seu usuário.
 
 ## Contato

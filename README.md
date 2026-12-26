@@ -2,7 +2,7 @@
 
 # 🏎️ Quotimeter
 
-**Quanto da sua cota de IA já foi, e se ela dura até renovar.<br>Claude, Codex e Grok Bot num painel só, ao lado do relógio do Windows.**
+**Quanto da sua cota de IA já foi, e se ela dura até renovar.<br>Claude, Codex, Grok Bot e Muse num painel só, ao lado do relógio do Windows.**
 
 [![Baixar a versão mais recente](https://img.shields.io/github/v/release/LightWolfMan/quotimeter-releases?label=baixar&style=for-the-badge&color=0078d4)](https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Setup.exe)
 &nbsp;
@@ -14,7 +14,7 @@
 
 </div>
 
-> **English:** Quotimeter is a Windows tray app that shows how much of your Claude, Codex and Grok Bot usage limits is gone and whether it will last until the next reset. The interface is mostly in Brazilian Portuguese for now.
+> **English:** Quotimeter is a Windows tray app that shows how much of your Claude, Codex, Grok Bot and (experimental) Muse usage limits is gone and whether it will last until the next reset. The interface is mostly in Brazilian Portuguese for now.
 
 ## ⬇️ Baixar e instalar
 
@@ -25,7 +25,7 @@
 > [!NOTE]
 > **O Windows pode mostrar uma tela azul dizendo "O Windows protegeu o computador".** Isso acontece porque o instalador não tem assinatura digital paga. Para continuar: **Mais informações → Executar assim mesmo**. O SHA256 de cada versão está na página dela, se quiser conferir o arquivo.
 
-Você precisa já ter entrado na sua conta pelo Claude Code, pelo Codex ou pelo Grok Bot neste computador. O Quotimeter usa esse login; ele não pede senha.
+Você precisa já ter entrado na sua conta pelo Claude Code, pelo Codex ou pelo Grok Bot neste computador. O Quotimeter usa esse login; ele não pede senha. O Muse é a exceção: você entra pela engrenagem, numa janela do próprio muse.ai.
 
 ## 🎨 As cores
 
@@ -42,17 +42,18 @@ Você precisa já ter entrado na sua conta pelo Claude Code, pelo Codex ou pelo 
 - Avisa quando há promoção de uso em dobro.
 - Mostra os resets guardados do Codex, quando vencem e o melhor horário para usar.
 - Usa um reset guardado do Codex direto pelo painel, sempre depois de um clique seu.
+- 🧪 **Experimental:** mostra a cota semanal do Muse, o assistente da Meta. Fica desligado até você entrar pela engrenagem. A Meta não oferece leitura oficial, então pode parar de funcionar se o site mudar.
 
 ## 🔒 Privacidade
 
-O programa não tem servidor próprio nem coleta dados. Ele lê o login que os aplicativos já guardaram no seu computador e consulta direto os serviços de cada um. Quando o login vence, ele pode renová-lo, como os próprios aplicativos fazem. Um serviço desligado na engrenagem não é consultado. Detalhes em [PRIVACY.md](PRIVACY.md).
+O programa não tem servidor próprio nem coleta dados. Ele lê o login que os aplicativos já guardaram no seu computador e consulta direto os serviços de cada um. No Muse, guarda só a sessão do login que você fizer, criptografada para o seu usuário do Windows. Quando o login vence, ele pode renová-lo, como os próprios aplicativos fazem. Um serviço desligado na engrenagem não é consultado. Detalhes em [PRIVACY.md](PRIVACY.md).
 
 As consultas usam endereços **não oficiais**, que podem mudar ou parar de funcionar sem aviso.
 
 ## 📄 Créditos e licenças
 
-Baseado no [Usage Monitor for Claude](https://github.com/jens-duttke/usage-monitor-for-claude), de Jens Duttke (MIT). A leitura do Grok Bot veio do [AI Status](https://github.com/gelzinn/ai-status) (MIT). As licenças de tudo que vai no instalador estão em [licencas](licencas).
+Baseado no [Usage Monitor for Claude](https://github.com/jens-duttke/usage-monitor-for-claude), de Jens Duttke (MIT). A leitura do Grok Bot veio do [AI Status](https://github.com/gelzinn/ai-status) (MIT). A do Muse se baseia no [CodexBar](https://github.com/steipete/CodexBar) (MIT) e no [BrimDeck](https://github.com/MoFeng2223/BrimDeck) (Apache-2.0). As licenças de tudo que vai no instalador estão em [licencas](licencas).
 
-Projeto independente, **sem ligação com Anthropic, OpenAI ou xAI**. Os nomes pertencem aos seus donos.
+Projeto independente, **sem ligação com Anthropic, OpenAI, xAI ou Meta**. Os nomes pertencem aos seus donos.
 
 Este repositório traz só o instalador; o código-fonte do Quotimeter é privado. Problemas e sugestões: [abra uma issue](https://github.com/LightWolfMan/quotimeter-releases/issues).
