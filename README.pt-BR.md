@@ -34,7 +34,7 @@ Claude, Codex, Grok Bot e Muse num painel só, na bandeja do sistema.
 - **Gráfico do histórico:** períodos de 5 horas (nos planos que têm esse limite) e 7 dias, alinhados à sua sessão. Os de 24 horas e 30 dias podem ser ligados nas configurações; o de 24 horas percorre a semana toda.
 - **Resets do Codex:** mostra os resets guardados, quando vencem e o melhor horário para usar. Dá para usar um pelo painel, sempre depois de um clique seu.
 - **Promoções:** avisa quando há promoção de uso em dobro.
-- **Atualização pelo próprio app:** quando sai uma versão nova, o rodapé do painel avisa. Um clique baixa, confere a assinatura e instala.
+- **Atualização pelo próprio app:** quando sai uma versão nova, o rodapé do painel avisa. Ele mostra antes o que muda; depois, um clique baixa, confere a assinatura e instala. O histórico de todas as versões também fica no painel.
 - **Temas:** claro, escuro ou igual ao do sistema.
 - **Muse (experimental):** cota semanal do assistente da Meta. Fica desligado até você entrar. A Meta não oferece leitura oficial, então pode parar de funcionar se o site mudar.
 
