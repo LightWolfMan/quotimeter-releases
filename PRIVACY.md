@@ -7,7 +7,7 @@ O Quotimeter roda só no seu computador. Não tem servidor próprio, anúncios, 
 ## O que ele lê
 
 - **Claude:** o login do Claude Code (`~/.claude/.credentials.json`).
-- **Codex:** o login do Codex (`~/.codex/auth.json`) e, quando você abre o histórico do Codex, os arquivos de sessão, só para somar os tokens.
+- **Codex:** o login do Codex (`~/.codex/auth.json`) e, quando você abre o histórico do Codex, os arquivos de sessão, só para somar os tokens. Do Skydive, lê apenas os horários das ações, para estimar quanto tempo resta.
 - **Grok Bot:** o login guardado pelo aplicativo Grok Bot, que é descriptografado na memória com a proteção do seu próprio usuário do sistema.
 
 - **Muse (experimental, desligado até você entrar):** você faz login numa janela do próprio muse.ai, aberta no Edge, no Chrome ou no Chromium com um perfil separado, apagado em seguida. O programa não vê a senha nem lê o login do aplicativo Muse. Ele guarda só a sessão desse login, criptografada para o seu usuário do Windows; no Linux, ela fica no chaveiro do sistema (gnome-keyring). Essa sessão dá acesso à sua conta do Muse; o programa a usa apenas para consultar a cota. "Sair", na engrenagem, apaga a sessão deste computador.
@@ -26,6 +26,8 @@ Fora essa sessão do Muse, logins e tokens nunca são gravados em outro lugar. N
 | `support.claude.com` e `learn.chatgpt.com` | páginas públicas de promoções e novidades, sem nenhum dado da conta |
 
 São endereços não oficiais, que podem mudar sem aviso. Um serviço desligado na engrenagem deixa de ter a cota consultada.
+
+Uma vez por dia, ele também pergunta ao `github.com` qual é a última versão do Quotimeter, sem enviar nenhum dado seu (como em qualquer acesso, o GitHub vê o endereço IP). A atualização só é baixada se você clicar, e só é instalada se a assinatura conferir. Para desligar: engrenagem > "Avisar de versão nova".
 
 ## O que ele muda
 

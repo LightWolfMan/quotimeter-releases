@@ -30,10 +30,11 @@ Claude, Codex, Grok Bot e Muse num painel só, na bandeja do sistema.
 
 ## Recursos
 
-- **Cotas e previsão:** mostra o uso de cada serviço, uma previsão feita com o seu ritmo recente e a pausa sugerida quando a cota pode acabar antes.
+- **Cotas e previsão:** mostra o uso de cada serviço, uma previsão feita com o seu ritmo recente a partir de 10% de uso e a pausa sugerida quando a cota pode acabar antes.
 - **Gráfico do histórico:** períodos de 5 horas, 24 horas, 7 dias e 30 dias, alinhados à sua sessão. O de 24 horas percorre a semana toda.
 - **Resets do Codex:** mostra os resets guardados, quando vencem e o melhor horário para usar. Dá para usar um pelo painel, sempre depois de um clique seu.
 - **Promoções:** avisa quando há promoção de uso em dobro.
+- **Atualização pelo próprio app:** quando sai uma versão nova, o rodapé do painel avisa. Um clique baixa, confere a assinatura e instala.
 - **Temas:** claro, escuro ou igual ao do sistema.
 - **Muse (experimental):** cota semanal do assistente da Meta. Fica desligado até você entrar. A Meta não oferece leitura oficial, então pode parar de funcionar se o site mudar.
 
@@ -45,7 +46,7 @@ Claude, Codex, Grok Bot e Muse num painel só, na bandeja do sistema.
 2. Abra o instalador. Não precisa ser administrador.
 3. Clique no ícone ao lado do relógio para abrir o painel.
 
-Para atualizar, abra o instalador novo por cima da versão atual. As configurações são mantidas.
+A partir da 2.3.0, atualize pelo painel: clique em **Atualizar para…** no rodapé. Em versões anteriores, abra o instalador novo por cima da atual. As configurações são mantidas nos dois casos.
 
 > [!NOTE]
 > O Windows pode mostrar uma tela azul dizendo "O Windows protegeu o computador", porque o instalador não tem assinatura digital. Escolha **Mais informações → Executar assim mesmo**. O SHA256 de cada versão está na [página dela](https://github.com/LightWolfMan/quotimeter-releases/releases/latest), se quiser conferir o arquivo.
@@ -64,10 +65,10 @@ Ou com o assistente, que instala, atualiza, repara e desinstala. Sem `paru` nem 
 curl -L https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Arch.tar.gz | tar xz && ./quotimeter/instalar.sh
 ```
 
-Depois, abra o **Quotimeter** pelo menu de aplicativos. Para atualizar, rode o mesmo comando de novo.
+Depois, abra o **Quotimeter** pelo menu de aplicativos. A partir da 2.3.0, atualize pelo rodapé do painel: ele abre o assistente num terminal, onde o `pacman` pede a sua senha. Em versões anteriores, rode o mesmo comando de novo.
 
 > [!IMPORTANT]
-> Esta é a primeira versão para Linux. Foi testada no XFCE com X11 em tela virtual, ainda não com contas reais do Claude, Codex e Grok Bot. Outros ambientes com bandeja podem funcionar, mas não foram testados.
+> A versão para Linux é nova. Foi testada no XFCE com X11 em tela virtual, ainda não com contas reais do Claude, Codex e Grok Bot. Outros ambientes com bandeja podem funcionar, mas não foram testados.
 
 ## Primeiros passos
 

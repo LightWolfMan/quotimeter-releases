@@ -7,7 +7,7 @@ Quotimeter runs only on your computer. It has no server of its own, ads, telemet
 ## What it reads
 
 - **Claude:** the Claude Code sign-in (`~/.claude/.credentials.json`).
-- **Codex:** the Codex sign-in (`~/.codex/auth.json`) and, when you open the Codex history, the session files, only to add up tokens.
+- **Codex:** the Codex sign-in (`~/.codex/auth.json`) and, when you open the Codex history, the session files, only to add up tokens. From Skydive, it reads only the times of its actions, to estimate how much time is left.
 - **Grok Bot:** the sign-in kept by the Grok Bot app, decrypted in memory with your own system user's protection.
 - **Muse (experimental, off until you sign in):** you sign in through a muse.ai window, opened in Edge, Chrome or Chromium with a separate profile that is deleted afterwards. Quotimeter does not see your password or read the Muse app's sign-in. It keeps only that session, encrypted for your Windows user; on Linux it is kept in the system keyring (gnome-keyring). The session gives access to your Muse account; Quotimeter uses it only to read the quota. "Sair" (Sign out), in the gear, deletes it from this computer.
 
@@ -25,6 +25,8 @@ Apart from that Muse session, sign-ins and tokens are never saved anywhere else.
 | `support.claude.com` and `learn.chatgpt.com` | public promotion and news pages, with no account data |
 
 These are unofficial addresses and may change without notice. The quota of a service you turn off in the gear is no longer queried.
+
+Once a day it also asks `github.com` for the latest Quotimeter version, without sending any of your data (as with any visit, GitHub sees the IP address). An update is downloaded only if you click, and installed only if its signature checks out. To turn this off: gear > "Avisar de versão nova" (New version notice).
 
 ## What it changes
 

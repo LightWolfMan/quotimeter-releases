@@ -30,10 +30,11 @@ Claude, Codex, Grok Bot and Muse in a single tray panel.
 
 ## Features
 
-- **Quotas and forecast:** shows usage for each service, a forecast based on your recent pace, and a suggested pause when the quota may run out early.
+- **Quotas and forecast:** shows usage for each service, a forecast based on your recent pace once 10% is used, and a suggested pause when the quota may run out early.
 - **History chart:** 5-hour, 24-hour, 7-day and 30-day views aligned with your quota session. The 24-hour view scrolls through the whole week.
 - **Codex resets:** shows saved resets, when they expire and the best time to use them. You can use one from the panel, always after your own click.
 - **Promotions:** lets you know when a double-usage promotion is on.
+- **Built-in updates:** when a new version is out, the panel footer offers it. One click downloads it, checks its signature and installs it.
 - **Themes:** light, dark or following the system.
 - **Muse (experimental):** weekly quota for Meta's assistant. It stays off until you sign in. Meta offers no official way to read it, so it may stop working if the site changes.
 
@@ -45,7 +46,7 @@ Claude, Codex, Grok Bot and Muse in a single tray panel.
 2. Run it. Administrator rights are not required.
 3. Click the icon next to the clock to open the panel.
 
-To update, run the new installer over the current version. Your settings are kept.
+From 2.3.0 on, update from the panel: click **Atualizar para…** (Update to…) in the footer. On older versions, run the new installer over the current one. Your settings are kept either way.
 
 > [!NOTE]
 > Windows may show a blue "Windows protected your PC" screen because the installer is not digitally signed. Choose **More info → Run anyway**. Each [release page](https://github.com/LightWolfMan/quotimeter-releases/releases/latest) lists the SHA256 so you can check the file.
@@ -64,10 +65,10 @@ Or with the assistant, which installs, updates, repairs and uninstalls. It falls
 curl -L https://github.com/LightWolfMan/quotimeter-releases/releases/latest/download/Quotimeter-Arch.tar.gz | tar xz && ./quotimeter/instalar.sh
 ```
 
-Then open **Quotimeter** from the applications menu. Run the same command again to update.
+Then open **Quotimeter** from the applications menu. From 2.3.0 on, update from the panel footer: it opens the assistant in a terminal, where `pacman` asks for your password. On older versions, run the same command again.
 
 > [!IMPORTANT]
-> This is the first Linux release. It was tested on XFCE with X11 in a virtual display, not yet with real Claude, Codex and Grok Bot accounts. Other desktops with a system tray may work but are untested.
+> Linux support is new. It was tested on XFCE with X11 in a virtual display, not yet with real Claude, Codex and Grok Bot accounts. Other desktops with a system tray may work but are untested.
 
 ## Getting started
 
