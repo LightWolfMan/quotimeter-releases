@@ -31,7 +31,7 @@ Claude, Codex, Grok Bot e Muse num painel só, na bandeja do sistema.
 ## Recursos
 
 - **Cotas e previsão:** mostra o uso de cada serviço, uma previsão feita com o seu ritmo recente a partir de 10% de uso e a pausa sugerida quando a cota pode acabar antes.
-- **Gráfico do histórico:** períodos de 5 horas, 24 horas, 7 dias e 30 dias, alinhados à sua sessão. O de 24 horas percorre a semana toda.
+- **Gráfico do histórico:** períodos de 5 horas (nos planos que têm esse limite) e 7 dias, alinhados à sua sessão. Os de 24 horas e 30 dias podem ser ligados nas configurações; o de 24 horas percorre a semana toda.
 - **Resets do Codex:** mostra os resets guardados, quando vencem e o melhor horário para usar. Dá para usar um pelo painel, sempre depois de um clique seu.
 - **Promoções:** avisa quando há promoção de uso em dobro.
 - **Atualização pelo próprio app:** quando sai uma versão nova, o rodapé do painel avisa. Um clique baixa, confere a assinatura e instala.

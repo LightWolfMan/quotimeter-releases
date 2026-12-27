@@ -31,7 +31,7 @@ Claude, Codex, Grok Bot and Muse in a single tray panel.
 ## Features
 
 - **Quotas and forecast:** shows usage for each service, a forecast based on your recent pace once 10% is used, and a suggested pause when the quota may run out early.
-- **History chart:** 5-hour, 24-hour, 7-day and 30-day views aligned with your quota session. The 24-hour view scrolls through the whole week.
+- **History chart:** 5-hour (on plans that have that limit) and 7-day views aligned with your quota session. Turn on the 24-hour and 30-day views in the settings; the 24-hour view scrolls through the whole week.
 - **Codex resets:** shows saved resets, when they expire and the best time to use them. You can use one from the panel, always after your own click.
 - **Promotions:** lets you know when a double-usage promotion is on.
 - **Built-in updates:** when a new version is out, the panel footer offers it. One click downloads it, checks its signature and installs it.

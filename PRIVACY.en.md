@@ -26,7 +26,7 @@ Apart from that Muse session, sign-ins and tokens are never saved anywhere else.
 
 These are unofficial addresses and may change without notice. The quota of a service you turn off in the gear is no longer queried.
 
-Once a day it also asks `github.com` for the latest Quotimeter version, without sending any of your data (as with any visit, GitHub sees the IP address). An update is downloaded only if you click, and installed only if its signature checks out. To turn this off: gear > "Avisar de versão nova" (New version notice).
+Once a day, or when you click "Procurar atualização" (Check for updates), it also asks `github.com` for the latest Quotimeter version, without sending any of your data (as with any visit, GitHub sees the IP address). An update is downloaded only if you click, and installed only if its signature checks out. To turn this off: gear > "Avisar de versão nova" (New version notice).
 
 ## What it changes
 

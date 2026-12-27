@@ -27,7 +27,7 @@ Fora essa sessão do Muse, logins e tokens nunca são gravados em outro lugar. N
 
 São endereços não oficiais, que podem mudar sem aviso. Um serviço desligado na engrenagem deixa de ter a cota consultada.
 
-Uma vez por dia, ele também pergunta ao `github.com` qual é a última versão do Quotimeter, sem enviar nenhum dado seu (como em qualquer acesso, o GitHub vê o endereço IP). A atualização só é baixada se você clicar, e só é instalada se a assinatura conferir. Para desligar: engrenagem > "Avisar de versão nova".
+Uma vez por dia, ou quando você clica em "Procurar atualização", ele também pergunta ao `github.com` qual é a última versão do Quotimeter, sem enviar nenhum dado seu (como em qualquer acesso, o GitHub vê o endereço IP). A atualização só é baixada se você clicar, e só é instalada se a assinatura conferir. Para desligar: engrenagem > "Avisar de versão nova".
 
 ## O que ele muda
 
