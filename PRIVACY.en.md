@@ -31,6 +31,7 @@ Once a day, or when you click "Procurar atualização" (Check for updates), it a
 ## What it changes
 
 - **Codex sign-in:** when it expires, it is renewed and written back to `auth.json`, as Codex itself does.
+- **Entrar (Sign in) button:** only when you click it, opens the official sign-in (`claude auth login`, `codex login` or the app) and waits for the sign-in file to change. Quotimeter never sees the password.
 - **Claude sign-in:** when it expires, Quotimeter runs `claude update`, which renews it. This may install a newer version of Claude Code.
 - **Codex reset:** used only after your own click in the panel.
 

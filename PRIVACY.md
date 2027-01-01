@@ -32,6 +32,7 @@ Uma vez por dia, ou quando você clica em "Procurar atualização", ele também 
 ## O que ele muda
 
 - **Login do Codex:** quando vence, é renovado e gravado de volta no `auth.json`, como o próprio Codex faz.
+- **Botão Entrar:** só quando você clica, abre o login oficial (`claude auth login`, `codex login` ou o aplicativo) e espera o arquivo de login mudar. O Quotimeter não vê a senha.
 - **Login do Claude:** quando vence, o programa executa `claude update`, que renova o login. Isso pode instalar uma versão mais nova do Claude Code.
 - **Reset do Codex:** só é gasto depois de um clique seu no painel.
 

@@ -72,7 +72,7 @@ Depois, abra o **Quotimeter** pelo menu de aplicativos. A partir da 2.3.0, atual
 
 ## Primeiros passos
 
-O Quotimeter usa o login que o Claude Code, o Codex ou o Grok Bot já guardou no seu computador, então entre primeiro nesses aplicativos. Ele nunca pede senha.
+O Quotimeter usa o login que o Claude Code, o Codex ou o Grok Bot já guardou no seu computador, então entre primeiro nesses aplicativos. Ele nunca pede senha. Quando um login vence, o cartão mostra o botão **Entrar**, que abre o login oficial.
 
 O Muse é a exceção: abra a engrenagem, escolha **Muse → Entrar** e faça o login numa janela do próprio muse.ai. No Linux, isso precisa do `chromium` e do `gnome-keyring`.
 

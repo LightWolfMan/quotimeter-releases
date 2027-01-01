@@ -72,7 +72,7 @@ Then open **Quotimeter** from the applications menu. From 2.3.0 on, update from 
 
 ## Getting started
 
-Quotimeter uses the sign-in that Claude Code, Codex or Grok Bot already keeps on your computer, so sign in to those apps first. It never asks for a password.
+Quotimeter uses the sign-in that Claude Code, Codex or Grok Bot already keeps on your computer, so sign in to those apps first. It never asks for a password. When a sign-in expires, the card shows an **Entrar** (Sign in) button that opens the official sign-in.
 
 Muse is the exception: open the gear, choose **Muse → Entrar** (Sign in) and sign in through a muse.ai window. On Linux this needs `chromium` and `gnome-keyring`.
 
