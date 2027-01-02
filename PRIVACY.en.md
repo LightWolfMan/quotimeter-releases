@@ -9,7 +9,7 @@ Quotimeter runs only on your computer. It has no server of its own, ads, telemet
 - **Claude:** the Claude Code sign-in (`~/.claude/.credentials.json`).
 - **Codex:** the Codex sign-in (`~/.codex/auth.json`) and, when you open the Codex history, the session files, only to add up tokens. From Skydive, it reads only the times of its actions, to estimate how much time is left.
 - **Grok Bot:** the sign-in kept by the Grok Bot app, decrypted in memory with your own system user's protection.
-- **Muse (experimental, off until you sign in):** you sign in through a muse.ai window, opened in Edge, Chrome or Chromium with a separate profile that is deleted afterwards. Quotimeter does not see your password or read the Muse app's sign-in. It keeps only that session, encrypted for your Windows user; on Linux it is kept in the system keyring (gnome-keyring). The session gives access to your Muse account; Quotimeter uses it only to read the quota. "Sair" (Sign out), in the gear, deletes it from this computer.
+- **Muse (off until you sign in):** you sign in through a muse.ai window, opened in Edge, Chrome or Chromium with a separate profile that is deleted afterwards. Quotimeter does not see your password or read the Muse app's sign-in. It keeps only that session, encrypted for your Windows user; on Linux it is kept in the system keyring (gnome-keyring). The session gives access to your Muse account; Quotimeter uses it only to read the quota. "Sair" (Sign out), in the gear, deletes it from this computer.
 
 Apart from that Muse session, sign-ins and tokens are never saved anywhere else. None is written to logs, and each is sent only to the service it belongs to.
 

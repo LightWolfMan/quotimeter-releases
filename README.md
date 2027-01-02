@@ -36,7 +36,7 @@ Claude, Codex, Grok Bot and Muse in a single tray panel.
 - **Promotions:** lets you know when a double-usage promotion is on.
 - **Built-in updates:** when a new version is out, the panel footer offers it. It shows what changes first; then one click downloads it, checks its signature and installs it. The history of every version is in the panel too.
 - **Themes:** light, dark or following the system.
-- **Muse (experimental):** weekly quota for Meta's assistant. It stays off until you sign in. Meta offers no official way to read it, so it may stop working if the site changes.
+- **Muse:** weekly quota for Meta's assistant. Extra tokens you buy get their own bar. It stays off until you sign in. Meta offers no official way to read it, so it may stop working if the site changes.
 
 ## Installation
 

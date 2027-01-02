@@ -36,7 +36,7 @@ Claude, Codex, Grok Bot e Muse num painel só, na bandeja do sistema.
 - **Promoções:** avisa quando há promoção de uso em dobro.
 - **Atualização pelo próprio app:** quando sai uma versão nova, o rodapé do painel avisa. Ele mostra antes o que muda; depois, um clique baixa, confere a assinatura e instala. O histórico de todas as versões também fica no painel.
 - **Temas:** claro, escuro ou igual ao do sistema.
-- **Muse (experimental):** cota semanal do assistente da Meta. Fica desligado até você entrar. A Meta não oferece leitura oficial, então pode parar de funcionar se o site mudar.
+- **Muse:** cota semanal do assistente da Meta. Os tokens extras comprados ganham uma barra própria. Fica desligado até você entrar. A Meta não oferece leitura oficial, então pode parar de funcionar se o site mudar.
 
 ## Instalação
 
